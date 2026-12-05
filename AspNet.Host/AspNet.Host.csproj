@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	  <UserSecretsId>5a87b5f4-b8c6-4901-b4c1-c7fa760a54ea</UserSecretsId>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\AspNet\AspNet.Api.csproj" />
+		<ProjectReference Include="..\AspNet.MVC\AspNet.MVC.csproj" />
+	</ItemGroup>
+
+</Project>

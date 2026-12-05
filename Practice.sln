@@ -13,6 +13,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AspNet.Domain", "AspNet.Dom
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AspNet.MVC", "AspNet.MVC\AspNet.MVC.csproj", "{583C9849-9FEC-49DA-B724-957E7922E86A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNet.Host", "AspNet.Host\AspNet.Host.csproj", "{2835581C-730B-4B80-8EE7-89C48B213268}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -39,6 +41,10 @@ Global
 		{583C9849-9FEC-49DA-B724-957E7922E86A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{583C9849-9FEC-49DA-B724-957E7922E86A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{583C9849-9FEC-49DA-B724-957E7922E86A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2835581C-730B-4B80-8EE7-89C48B213268}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2835581C-730B-4B80-8EE7-89C48B213268}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2835581C-730B-4B80-8EE7-89C48B213268}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2835581C-730B-4B80-8EE7-89C48B213268}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
